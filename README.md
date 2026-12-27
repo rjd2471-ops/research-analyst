@@ -2,7 +2,7 @@
 
 A Streamlit app that takes a research topic, gathers information from the web, writes a report and reviews it.
 
-**Live demo:** coming soon
+**Live demo:** https://research-analyst.streamlit.app/
 
 ![App screenshot](assets/screenshot.png)
 
