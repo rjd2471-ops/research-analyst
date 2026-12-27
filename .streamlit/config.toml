@@ -1,0 +1,18 @@
+[theme]
+base = "dark"
+backgroundColor = "#0a0a0f"
+secondaryBackgroundColor = "#16161e"
+textColor = "#e8e4dc"
+primaryColor = "#ff8c32"
+
+[server]
+# Stops Streamlit from scanning every file inside big libraries (langchain,
+# torch, etc.), which is a common cause of slow start and lag.
+fileWatcherType = "none"
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

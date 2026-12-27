@@ -1,0 +1,12 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Virtual environment and temporary files
+.venv/
+__pycache__/
+*.pyc
+*.log
+
+# Editor files
+.vscode/
